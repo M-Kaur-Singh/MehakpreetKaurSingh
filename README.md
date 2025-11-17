@@ -1,4 +1,4 @@
-# Hi, I'm Mehakpreet Kaur Singh 👋
+# Hi, I'm Mehak K-S 👋
 
 Welcome to my GitHub! I’m a second-year Computer Science student from London. I’m passionate about programming, web development, and exploring open-source projects. 🌱  
 
@@ -23,6 +23,11 @@ Welcome to my GitHub! I’m a second-year Computer Science student from London. 
 - 💻 Enthusiastic about coding and web development  
 - 🔭 Learning new technologies and exploring open-source  
 - 🌟 Always building and growing as a developer  
+
+---
+
+## 📊 GitHub Stats
+![Mehakpreet's GitHub stats](https://github-readme-stats.vercel.app/api?username=M-Kaur-Singh&show_icons=true&theme=radical)
 
 ---
 
