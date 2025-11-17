@@ -1,6 +1,8 @@
 # Hi, I'm Mehakpreet Kaur Singh 👋
 
-Welcome to my GitHub! I’m a second-year Computer Science student from London, learning programming, web development, and exploring open-source projects. I love coding and sharing my learning journey here. 🌱
+Welcome to my GitHub! I’m a second-year Computer Science student from London. I’m passionate about programming, web development, and exploring open-source projects. 🌱  
+
+---
 
 ## 🛠️ Skills & Technologies
 
@@ -14,10 +16,14 @@ Welcome to my GitHub! I’m a second-year Computer Science student from London, 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+---
+
 ## 🌱 About Me
-- 🎓 Second-year Computer Science student
-- 💻 Enthusiastic about coding and web development
-- 🔭 Learning new technologies and exploring open-source
-- 🌟 Always building and learning
+- 🎓 Second-year Computer Science student  
+- 💻 Enthusiastic about coding and web development  
+- 🔭 Learning new technologies and exploring open-source  
+- 🌟 Always building and growing as a developer  
+
+---
 
 *Thanks for visiting my profile! Happy coding! 💻✨*
