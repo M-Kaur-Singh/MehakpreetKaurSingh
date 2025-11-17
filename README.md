@@ -26,9 +26,4 @@ Welcome to my GitHub! I’m a second-year Computer Science student from London. 
 
 ---
 
-## 📊 GitHub Stats
-![Mehakpreet's GitHub stats](https://github-readme-stats.vercel.app/api?username=M-Kaur-Singh&show_icons=true&theme=radical)
-
----
-
 *Thanks for visiting my profile! Happy coding! 💻✨*
